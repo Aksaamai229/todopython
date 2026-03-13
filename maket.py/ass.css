@@ -1,0 +1,121 @@
+ * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+            margin: 0;
+        }
+
+       
+        .search-bar {
+            display: flex;
+            width: 100%;
+            max-width: 800px;
+            margin-bottom: 30px;
+        }
+
+        .search-input {
+            flex-grow: 1;
+            padding: 12px 15px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-right: none;
+            outline: none;
+        }
+
+        .add-button {
+            background-color: #d72202; 
+            color: rgb(255, 255, 255);
+            border: none;
+            padding: 0 25px;
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+
+        
+        .grid-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            max-width: 1100px;
+            justify-content: flex-start;
+        }
+
+        
+        .card {
+            width: 350px;
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(255, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+        }
+
+        
+        .card-green {
+            background-color: #3a9c44; 
+        }
+
+        .card-yellow {
+            background-color: #00d8e7; 
+        }
+
+        .card-gray {
+            background-color: #f900af; 
+            color: #ff0404;
+        }
+
+        
+        
+        
+        .checkbox-area {
+            margin-right: 15px;
+        }
+        .checkbox-area input {
+            transform: scale(1.4);
+        }
+
+        
+        .info-area {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .date {
+            font-size: 12px;
+            opacity: 0.7;
+        }
+
+       
+        .card-gray .title {
+            text-decoration: line-through;
+        }
+
+        
+        .icons-area {
+            display: flex;
+            gap: 10px;
+            font-size: 18px;
+            color: #555;
+        }
+
+       
+        .star-active {
+            color: #fbc02d; 
+        }
+        
