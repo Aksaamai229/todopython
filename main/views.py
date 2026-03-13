@@ -6,3 +6,7 @@ def homepage(request):
 
 def test(request):
     return render(request,"test.html")
+
+def test(request):
+    return HttpResponse("test 2 page")
+
